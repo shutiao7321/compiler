@@ -4,5 +4,6 @@ int main(void)
    int y=2;
    int z=3;
    x=y+-z;
+   printf("%d/n",x)
 }
 
